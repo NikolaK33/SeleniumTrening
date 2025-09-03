@@ -1,5 +1,6 @@
 package Base;
 
+import Pages.CartPage;
 import Pages.Homepage;
 import Pages.LoginPage;
 import org.openqa.selenium.WebDriver;
@@ -14,6 +15,7 @@ public class BaseTests {
     public WebDriver driver;
     public WebDriverWait wait;
 
+    public CartPage cartPage;
     public LoginPage loginPage;
     public Homepage homepage;
     public ExcelReader excelReader;
